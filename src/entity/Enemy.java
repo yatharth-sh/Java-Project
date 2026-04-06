@@ -10,10 +10,9 @@ public class Enemy extends GameObject {
 
     @Override
     public void update() {
-        // Enemy moves downwards
-        y += speed;
+                y += speed;
 
-        // Mark inactive if it goes off-screen (say, 600 height + buffer)
+        
         if (y > 600 + height) {
             active = false;
         }

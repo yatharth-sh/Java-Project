@@ -7,6 +7,8 @@ public class KeyHandler implements KeyListener {
 
     public boolean upPressed, downPressed, leftPressed, rightPressed;
     public boolean spacePressed;
+    public boolean enterPressed;
+    public boolean rPressed;
 
     @Override
     public void keyTyped(KeyEvent e) {
@@ -32,6 +34,12 @@ public class KeyHandler implements KeyListener {
         if (code == KeyEvent.VK_SPACE) {
             spacePressed = true;
         }
+        if (code == KeyEvent.VK_ENTER) {
+            enterPressed = true;
+        }
+        if (code == KeyEvent.VK_R) {
+            rPressed = true;
+        }
     }
 
     @Override
@@ -52,6 +60,12 @@ public class KeyHandler implements KeyListener {
         }
         if (code == KeyEvent.VK_SPACE) {
             spacePressed = false;
+        }
+        if (code == KeyEvent.VK_ENTER) {
+            enterPressed = false;
+        }
+        if (code == KeyEvent.VK_R) {
+            rPressed = false;
         }
     }
 }
